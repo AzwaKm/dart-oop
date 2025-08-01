@@ -7,8 +7,8 @@
 // blueprint
 class Student {
   // properties
-  String name;
-  int age;
+  String? name; // tanda ? melanggar aturan
+  int? age; // tanda ? melanggar aturan
 }
 
 void main() {
